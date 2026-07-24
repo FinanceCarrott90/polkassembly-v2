@@ -17,7 +17,7 @@
   "dependencies": {
     "@polkadot/util-crypto": "^13.5.1",
     "algoliasearch": "^5.25.0",
-    "axios": "^1.8.4",
+    "axios": "^1.18.0",
     "dayjs": "^1.11.13",
     "dotenv": "^16.4.7",
     "firebase-admin": "^12.6.0",
